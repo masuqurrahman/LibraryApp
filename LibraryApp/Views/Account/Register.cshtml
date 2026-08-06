@@ -1,0 +1,67 @@
+﻿@{
+    ViewData["Title"] = "Register as Library Member";
+}
+
+<nav class="breadcrumb-lg" style="--bs-breadcrumb-divider: '>';" aria-label="breadcrumb">
+    <ol class="breadcrumb">
+        <li class="breadcrumb-item"><a asp-controller="Home" asp-action="Index">Home</a></li>
+        <li class="breadcrumb-item active" aria-current="page">Register</li>
+    </ol>
+</nav>
+
+<hr />
+
+<div class="row">
+    <div class="col-md-6">
+        <div class="card shadow-sm rounded-3">
+            <div class="card-body">
+                <form asp-action="Register" method="post" class="row g-3 needs-validation" novalidate>
+                    <div asp-validation-summary="All" class="text-danger mb-2"></div>
+
+                    <div class="mb-0">
+                        <label for="name" class="form-label">Full Name</label>
+                        <input id="name" name="name" class="form-control" required />
+                        <div class="invalid-feedback">
+                            Please enter your full name.
+                        </div>
+                    </div>
+
+                    <div class="mb-0">
+                        <label for="email" class="form-label">Email</label>
+                        <input id="email" name="email" type="email" class="form-control" required />
+                        <div class="invalid-feedback">
+                            Please enter a valid email address.
+                        </div>
+                    </div>
+
+                    <div class="mb-0">
+                        <label for="phone" class="form-label">Phone</label>
+                        <input id="phone" name="phone" class="form-control" />
+                        <div class="invalid-feedback">
+                            Please enter a valid phone number.
+                        </div>
+                    </div>
+
+                    <div class="mb-0">
+                        <label for="password" class="form-label">Password</label>
+                        <input id="password" name="password" type="password" class="form-control" required minlength="6" />
+                        <div class="invalid-feedback">
+                            Password must be at least 6 characters and contain uppercase, lowercase, and a symbol.
+                        </div>
+                    </div>
+
+                    <div class="mb-0">
+                        <input type="submit" value="Sign Up" class="btn btn-primary" />
+                        <a asp-controller="Home" asp-action="Index" class="btn btn-secondary">Cancel</a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

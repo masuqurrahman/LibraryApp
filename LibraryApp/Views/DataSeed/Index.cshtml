@@ -1,0 +1,86 @@
+@{
+    ViewData["Title"] = "Data Seed Files";
+    var files = Model as List<string>;
+}
+
+<h2>Data Seed Files</h2>
+<hr />
+
+@if (TempData["Message"] != null)
+{
+    <div class="row">
+        <div class="col-md-6">
+            <div class="alert alert-success">@TempData["Message"]</div>
+		</div>
+	</div>
+}
+
+@if (TempData["Logs"] != null)
+{
+    <div class="row">
+        <div class="col-md-6">
+
+            <div class="card bg-light mt-3">
+                <div class="card-body">
+                    <h5><strong>Logs:</strong></h5>
+                    <pre style="text-align: left; white-space: pre-wrap;">@TempData["Logs"]</pre>
+                </div>
+            </div>
+        </div>
+	</div>
+}
+<div class="row">
+    <div class="col-md-6">
+
+        <table class="table table-bordered mt-4">
+            <thead>
+                <tr>
+                    <th>File Name</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                @if (files != null && files.Any())
+                {
+                    @foreach (var file in files)
+                    {
+                        <tr>
+                            <td>@file</td>
+                            <td>
+                                <a asp-action="ViewFile" asp-route-fileName="@file" class="btn btn-sm btn-primary">
+                                    View
+                                </a>
+                            </td>
+                        </tr>
+                    }
+                }
+                else
+                {
+                    <tr>
+                        <td colspan="2">No seed files found in the DataSeed folder.</td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+</div>
+
+<div class="row">
+    <div class="col-md-6">
+
+    <div class="mt-4 d-flex gap-3">
+        <form asp-action="RunSeed" method="post">
+            <button type="submit" class="btn btn-success">
+                <i class="bi bi-play-circle"></i> Run Data Seed
+            </button>
+        </form>
+
+        <form asp-action="ClearDatabase" method="post"
+              onsubmit="return confirm('Are you sure you want to delete all data from the database?');">
+            <button type="submit" class="btn btn-danger">
+                <i class="bi bi-trash"></i> Clear Database
+            </button>
+        </form>
+    </div>
+    </div>
+</div>

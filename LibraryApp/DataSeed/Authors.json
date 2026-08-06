@@ -1,0 +1,202 @@
+[
+  {
+    "Id": 1,
+    "Name": "J.K. Rowling",
+    "Biography": "British author, best known for the Harry Potter series.",
+    "DateOfBirth": "1965-07-31T00:00:00Z",
+    "DateOfDeath": null,
+    "Nationality": 7,
+    "CreatedAt": "2023-01-10T10:00:00Z",
+    "UpdatedAt": null
+  },
+  {
+    "Id": 2,
+    "Name": "George R.R. Martin",
+    "Biography": "American novelist and short story writer, known for A Song of Ice and Fire.",
+    "DateOfBirth": "1948-09-20T00:00:00Z",
+    "DateOfDeath": null,
+    "Nationality": 1,
+    "CreatedAt": "2023-01-11T10:00:00Z",
+    "UpdatedAt": null
+  },
+  {
+    "Id": 3,
+    "Name": "J.R.R. Tolkien",
+    "Biography": "English writer, poet, and academic, author of The Lord of the Rings.",
+    "DateOfBirth": "1892-01-03T00:00:00Z",
+    "DateOfDeath": "1973-09-02T00:00:00Z",
+    "Nationality": 7,
+    "CreatedAt": "2023-01-12T10:00:00Z",
+    "UpdatedAt": null
+  },
+  {
+    "Id": 4,
+    "Name": "Agatha Christie",
+    "Biography": "English writer known for detective novels featuring Hercule Poirot.",
+    "DateOfBirth": "1890-09-15T00:00:00Z",
+    "DateOfDeath": "1976-01-12T00:00:00Z",
+    "Nationality": 7,
+    "CreatedAt": "2023-01-13T10:00:00Z",
+    "UpdatedAt": null
+  },
+  {
+    "Id": 5,
+    "Name": "Stephen King",
+    "Biography": "American author of horror, supernatural fiction, suspense, and fantasy novels.",
+    "DateOfBirth": "1947-09-21T00:00:00Z",
+    "DateOfDeath": null,
+    "Nationality": 1,
+    "CreatedAt": "2023-01-14T10:00:00Z",
+    "UpdatedAt": null
+  },
+  {
+    "Id": 6,
+    "Name": "Isaac Asimov",
+    "Biography": "American writer and professor of biochemistry, known for science fiction.",
+    "DateOfBirth": "1920-01-02T00:00:00Z",
+    "DateOfDeath": "1992-04-06T00:00:00Z",
+    "Nationality": 1,
+    "CreatedAt": "2023-01-15T10:00:00Z",
+    "UpdatedAt": null
+  },
+  {
+    "Id": 7,
+    "Name": "Arthur Conan Doyle",
+    "Biography": "British writer, creator of Sherlock Holmes.",
+    "DateOfBirth": "1859-05-22T00:00:00Z",
+    "DateOfDeath": "1930-07-07T00:00:00Z",
+    "Nationality": 7,
+    "CreatedAt": "2023-01-16T10:00:00Z",
+    "UpdatedAt": null
+  },
+  {
+    "Id": 8,
+    "Name": "Leo Tolstoy",
+    "Biography": "Russian author known for War and Peace and Anna Karenina.",
+    "DateOfBirth": "1828-09-09T00:00:00Z",
+    "DateOfDeath": "1910-11-20T00:00:00Z",
+    "Nationality": 15,
+    "CreatedAt": "2023-01-17T10:00:00Z",
+    "UpdatedAt": null
+  },
+  {
+    "Id": 9,
+    "Name": "Charles Dickens",
+    "Biography": "English writer and social critic, known for A Tale of Two Cities.",
+    "DateOfBirth": "1812-02-07T00:00:00Z",
+    "DateOfDeath": "1870-06-09T00:00:00Z",
+    "Nationality": 7,
+    "CreatedAt": "2023-01-18T10:00:00Z",
+    "UpdatedAt": null
+  },
+  {
+    "Id": 10,
+    "Name": "Mark Twain",
+    "Biography": "American writer and humorist, known for The Adventures of Tom Sawyer.",
+    "DateOfBirth": "1835-11-30T00:00:00Z",
+    "DateOfDeath": "1910-04-21T00:00:00Z",
+    "Nationality": 1,
+    "CreatedAt": "2023-01-19T10:00:00Z",
+    "UpdatedAt": null
+  },
+  {
+    "Id": 11,
+    "Name": "Jane Austen",
+    "Biography": "English novelist known for Pride and Prejudice.",
+    "DateOfBirth": "1775-12-16T00:00:00Z",
+    "DateOfDeath": "1817-07-18T00:00:00Z",
+    "Nationality": 7,
+    "CreatedAt": "2023-01-20T10:00:00Z",
+    "UpdatedAt": null
+  },
+  {
+    "Id": 12,
+    "Name": "Harper Lee",
+    "Biography": "American novelist widely known for To Kill a Mockingbird.",
+    "DateOfBirth": "1926-04-28T00:00:00Z",
+    "DateOfDeath": "2016-02-19T00:00:00Z",
+    "Nationality": 1,
+    "CreatedAt": "2023-01-21T10:00:00Z",
+    "UpdatedAt": null
+  },
+  {
+    "Id": 13,
+    "Name": "Suzanne Collins",
+    "Biography": "American author known for The Hunger Games trilogy.",
+    "DateOfBirth": "1962-08-10T00:00:00Z",
+    "DateOfDeath": null,
+    "Nationality": 1,
+    "CreatedAt": "2023-01-22T10:00:00Z",
+    "UpdatedAt": null
+  },
+  {
+    "Id": 14,
+    "Name": "Dan Brown",
+    "Biography": "American author best known for The Da Vinci Code.",
+    "DateOfBirth": "1964-06-22T00:00:00Z",
+    "DateOfDeath": null,
+    "Nationality": 1,
+    "CreatedAt": "2023-01-23T10:00:00Z",
+    "UpdatedAt": null
+  },
+  {
+    "Id": 15,
+    "Name": "Ernest Hemingway",
+    "Biography": "American novelist and journalist, known for The Old Man and the Sea.",
+    "DateOfBirth": "1899-07-21T00:00:00Z",
+    "DateOfDeath": "1961-07-02T00:00:00Z",
+    "Nationality": 1,
+    "CreatedAt": "2023-01-24T10:00:00Z",
+    "UpdatedAt": null
+  },
+  {
+    "Id": 16,
+    "Name": "George Orwell",
+    "Biography": "English novelist, essayist, and critic, known for 1984 and Animal Farm.",
+    "DateOfBirth": "1903-06-25T00:00:00Z",
+    "DateOfDeath": "1950-01-21T00:00:00Z",
+    "Nationality": 7,
+    "CreatedAt": "2023-01-25T10:00:00Z",
+    "UpdatedAt": null
+  },
+  {
+    "Id": 17,
+    "Name": "F. Scott Fitzgerald",
+    "Biography": "American novelist known for The Great Gatsby.",
+    "DateOfBirth": "1896-09-24T00:00:00Z",
+    "DateOfDeath": "1940-12-21T00:00:00Z",
+    "Nationality": 1,
+    "CreatedAt": "2023-01-26T10:00:00Z",
+    "UpdatedAt": null
+  },
+  {
+    "Id": 18,
+    "Name": "C.S. Lewis",
+    "Biography": "British writer and theologian, author of The Chronicles of Narnia.",
+    "DateOfBirth": "1898-11-29T00:00:00Z",
+    "DateOfDeath": "1963-11-22T00:00:00Z",
+    "Nationality": 7,
+    "CreatedAt": "2023-01-27T10:00:00Z",
+    "UpdatedAt": null
+  },
+  {
+    "Id": 19,
+    "Name": "Gabriel Garcia Marquez",
+    "Biography": "Colombian novelist, author of One Hundred Years of Solitude.",
+    "DateOfBirth": "1927-03-06T00:00:00Z",
+    "DateOfDeath": "2014-04-17T00:00:00Z",
+    "Nationality": 5,
+    "CreatedAt": "2023-01-28T10:00:00Z",
+    "UpdatedAt": null
+  },
+  {
+    "Id": 20,
+    "Name": "Paulo Coelho",
+    "Biography": "Brazilian lyricist and novelist best known for The Alchemist.",
+    "DateOfBirth": "1947-08-24T00:00:00Z",
+    "DateOfDeath": null,
+    "Nationality": 4,
+    "CreatedAt": "2023-01-29T10:00:00Z",
+    "UpdatedAt": null
+  }
+]

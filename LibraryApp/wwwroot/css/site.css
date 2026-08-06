@@ -1,0 +1,75 @@
+html {
+  font-size: 14px;
+}
+
+@media (min-width: 768px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
+  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+}
+
+html {
+  position: relative;
+  min-height: 100%;
+}
+
+body {
+  margin-bottom: 60px;
+}
+
+.form-floating > .form-control-plaintext::placeholder, .form-floating > .form-control::placeholder {
+  color: var(--bs-secondary-color);
+  text-align: end;
+}
+
+.form-floating > .form-control-plaintext:focus::placeholder, .form-floating > .form-control:focus::placeholder {
+  text-align: start;
+}
+
+.btn-primary {
+    background-color: rgba(78, 168, 185, 1);
+    color: white;
+}
+
+.btn-primary:hover {
+    background-color: rgba(78, 168, 185, 0.8); /* slightly transparent on hover */
+    color: white;
+}
+
+.btn-primary.active,
+.btn-primary:active {
+    background-color: rgba(50, 120, 135, 1); /* deeper/darker teal */
+    color: white;
+}
+
+.breadcrumb-lg .breadcrumb {
+    font-size: 1.5rem; /* adjust as needed */
+}
+
+
+.delete_warning {
+    color: #1e1e3f; /* yellow-300 */
+    background-color: #fcd34d; /* indigo-900 */
+}
+
+
+/* Remove column striping from header only */
+.table-striped-columns > thead > tr > th {
+    --bs-bg-opacity: 1;
+    --bs-table-color-type: rgba(var(--bs-gray-500), var(--bs-bg-opacity)) !important;
+    --bs-table-bg-type: var(--bs-gray-300) !important;
+}
+
+.table-striped-columns > :not(caption) > tr > td:nth-child(2n) {
+    --bs-table-color-type: var(--bs-table-striped-color) !important;
+    --bs-table-bg-type: var(--bs-gray-100) !important;
+}
+
+.section-home-padding {
+    padding: 0 0 70px 0; /* top=0, right=0, bottom=70px, left=0 */
+    position: relative;
+}

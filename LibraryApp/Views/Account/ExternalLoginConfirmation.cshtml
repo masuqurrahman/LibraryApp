@@ -1,0 +1,29 @@
+﻿@model LibraryApp.Models.ExternalLoginConfirmationViewModel
+
+@{
+    ViewData["Title"] = "Complete External Login";
+}
+
+<h2>@ViewData["Title"]</h2>
+
+<p>Please confirm your account details to complete login:</p>
+
+<form asp-action="ExternalLoginConfirmation" method="post">
+    <div class="form-group">
+        <label asp-for="Name"></label>
+        <input asp-for="Name" class="form-control" />
+        <span asp-validation-for="Name" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="Email"></label>
+        <input asp-for="Email" class="form-control" readonly />
+        <span asp-validation-for="Email" class="text-danger"></span>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Confirm</button>
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

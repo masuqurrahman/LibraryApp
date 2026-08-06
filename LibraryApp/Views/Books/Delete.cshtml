@@ -1,0 +1,62 @@
+@model LibraryApp.Models.Book
+
+@{
+    ViewData["Title"] = "Delete";
+}
+
+<nav class="breadcrumb-lg" style="--bs-breadcrumb-divider: '>';" aria-label="breadcrumb">
+    <ol class="breadcrumb">
+        <li class="breadcrumb-item"><a asp-action="Index">Books</a></li>
+        <li class="breadcrumb-item active" aria-current="page">Delete</li>
+    </ol>
+</nav>
+<hr />
+<div class="row">
+    <div class="col-md-6">
+        <div class="mb-3 p-3 delete_warning rounded-3">
+            <h5>Are you sure you want to delete this?</h5>
+        </div>
+    </div>
+</div>
+
+<div class="row">
+    <div class="col-md-6">
+        <div class="card">
+            <div class="card-body">
+                <div class="row border-bottom py-2">
+                    <div class="col-sm-4 fw-bold">@Html.DisplayNameFor(model => model.Title)</div>
+                    <div class="col">@Html.DisplayFor(model => model.Title)</div>
+                </div>
+                <div class="row border-bottom py-2">
+                    <div class="col-sm-4 fw-bold">@Html.DisplayNameFor(model => model.Author)</div>
+                    <div class="col">@Html.DisplayFor(model => model.Author.Name)</div>
+                </div>
+                <div class="row border-bottom py-2">
+                    <div class="col-sm-4 fw-bold">@Html.DisplayNameFor(model => model.PublishedDate)</div>
+                    <div class="col">@Html.DisplayFor(model => model.PublishedDate)</div>
+                </div>
+                <div class="row border-bottom py-2">
+                    <div class="col-sm-4 fw-bold">@Html.DisplayNameFor(model => model.Category)</div>
+                    <div class="col">@Html.DisplayFor(model => model.Category)</div>
+                </div>
+                <div class="row border-bottom py-2">
+                    <div class="col-sm-4 fw-bold">@Html.DisplayNameFor(model => model.LibraryBranch)</div>
+                    <div class="col">@Html.DisplayFor(model => model.LibraryBranch.BranchName)</div>
+                </div>
+                <div class="row border-bottom py-2">
+                    <div class="col-sm-4 fw-bold">@Html.DisplayNameFor(model => model.Price)</div>
+                    <div class="col">@Html.DisplayFor(model => model.Price)</div>
+                </div>
+                <div class="row py-2">
+                    <div class="col-sm-5">
+                        <form asp-action="Delete">
+                            <input type="hidden" asp-for="Id" />
+                            <input type="submit" value="Delete" class="btn btn-danger" />
+                            <a asp-action="Index" class="btn btn-secondary">Cancel</a>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

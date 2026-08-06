@@ -1,0 +1,60 @@
+@model LibraryApp.Models.Requisition
+
+@{
+    ViewData["Title"] = "Edit";
+    bool isReturned = Model.IsReturned;
+}
+<nav class="breadcrumb-lg" style="--bs-breadcrumb-divider: '>';" aria-label="breadcrumb">
+    <ol class="breadcrumb">
+        <li class="breadcrumb-item active" aria-current="page">Requisition</li>
+        <li class="breadcrumb-item"><a asp-action="Create">Edit</a></li>
+    </ol>
+</nav>
+<hr />
+<div class="row">
+    <div class="col-md-6">
+        <div class="card">
+            <div class="card-body">
+                <form asp-action="Edit" class="row g-3 needs-validation" novalidate>
+
+                    <input type="hidden" asp-for="Id" />
+                    <div class="mb-0">
+                        <label asp-for="CustomerId" class="control-label"></label>
+                        <select asp-for="CustomerId" class="form-control" asp-items="ViewBag.CustomerId"></select>
+                        <div class="invalid-feedback">
+                            Please select a member.
+                        </div>
+                    </div>
+                    <div class="mb-0">
+                        <label asp-for="BookId" class="control-label"></label>
+                        <select asp-for="BookId" class="form-control" asp-items="ViewBag.BookId"></select>
+                        <div class="invalid-feedback">
+                            Please select a book.
+                        </div>
+                    </div>
+                    <div class="mb-0">
+                        <label asp-for="RequisitionDate" class="control-label"></label>
+                        <input asp-for="RequisitionDate" class="form-control" value="@DateTime.Now.ToString("yyyy-MM-dd")" readonly />
+                        <div class="invalid-feedback">
+                            Please enter requisition date.
+                        </div>
+                    </div>
+                    <div class="mb-0">
+                        <label class="form-check-label">
+                            <input class="form-check-input" asp-for="IsReturned" /> @Html.DisplayNameFor(model => model.IsReturned)
+                        </label>
+                    </div>
+                    <div class="mb-0">
+                        <button type="submit" class="btn btn-primary" @(isReturned ? "disabled" : "")>Save</button>
+                        <a asp-action="Index" class="btn btn-secondary">Cancel</a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

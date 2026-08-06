@@ -1,0 +1,14 @@
+﻿@inject Microsoft.AspNetCore.Routing.LinkGenerator LinkGenerator
+
+@{
+    Layout = ViewData["Layout"]?.ToString() ?? "_Layout";
+    ViewData["Title"] = "Error " + ViewData["StatusCode"];
+    var message = ViewData["Message"] ?? "An error occurred.";
+    var statusCode = ViewData["StatusCode"] ?? 0;
+}
+
+<div class="container text-center mt-5">
+    <h1 class="display-4 text-danger">@statusCode</h1>
+    <p class="lead">@message</p>
+    <a class="btn btn-secondary mt-3" href="@LinkGenerator.GetPathByAction("Index","Home")">Back to Home</a>
+</div>

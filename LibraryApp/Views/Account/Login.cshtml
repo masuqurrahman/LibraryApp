@@ -1,0 +1,92 @@
+﻿@{
+    ViewData["Title"] = "Login";
+}
+
+<nav class="breadcrumb-lg" style="--bs-breadcrumb-divider: '>';" aria-label="breadcrumb">
+    <ol class="breadcrumb">
+        <li class="breadcrumb-item"><a asp-controller="Home" asp-action="Index">Home</a></li>
+        <li class="breadcrumb-item active" aria-current="page">Login</li>
+    </ol>
+</nav>
+
+<hr />
+@if (TempData["ErrorMessage"] != null)
+{
+    <div class="row">
+        <div class="col-md-6">
+            <div class="mb-3 p-3 delete_warning rounded-3">
+                @TempData["ErrorMessage"]
+            </div>
+        </div>
+    </div>
+
+}
+<div class="row">
+    <div class="col-md-6">
+        <div class="card shadow-sm rounded-3">
+            <div class="card-body">
+                <h3 class="card-title mb-4 text-center">Sign in to your account</h3>
+
+                <form asp-action="Login" method="post" class="row g-3 needs-validation" novalidate>
+                    <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+
+                    <div class="mb-0">
+                        <label for="email" class="form-label">Email</label>
+                        <input id="email" name="email" type="email" class="form-control" required />
+                        <div class="invalid-feedback">
+                            Please enter your email.
+                        </div>
+                    </div>
+
+                    <div class="mb-0">
+                        <label for="password" class="form-label">Password</label>
+                        <input id="password" name="password" type="password" class="form-control" required />
+                        <div class="invalid-feedback">
+                            Please enter your password.
+                        </div>
+                    </div>
+
+                    <div class="mb-0 text-center">
+                        <button type="submit" class="btn btn-primary w-100 mt-3">Login</button>
+                    </div>
+                </form>
+
+                <div class="text-center mt-3">
+                    <p class="mb-1">
+                        Don't have an account?
+                        <a asp-action="Register" class="text-decoration-none">Register here</a>
+                    </p>
+                </div>
+
+                <hr />
+
+                <h5 class="text-center mb-3">Or sign in with</h5>
+                <form asp-action="ExternalLogin" method="post" class="text-center my-3">
+                    <input type="hidden" name="returnUrl" value="/" />
+
+                    <button type="submit" name="provider" value="Google" class="btn btn-outline-danger me-2 mb-2">
+                        <i class="bi bi-google"></i> Google
+                    </button>
+
+                    <button type="submit" name="provider" value="Microsoft" class="btn btn-outline-primary me-2 mb-2">
+                        <i class="bi bi-microsoft"></i> Microsoft
+                    </button>
+
+                    <button type="submit" name="provider" value="Facebook" class="btn btn-outline-primary mb-2">
+                        <i class="bi bi-facebook"></i> Facebook
+                    </button>
+                </form>
+
+                <p class="mt-3 small text-muted text-center">
+                    When you sign in with a social account, your name and email will be stored for account linking.
+                </p>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

@@ -1,0 +1,22 @@
+[
+  { "Id": 1, "BranchName": "Vancouver Central Library", "Location": 1 },
+  { "Id": 2, "BranchName": "Surrey City Centre Library", "Location": 2 },
+  { "Id": 3, "BranchName": "Burnaby Metrotown Library", "Location": 3 },
+  { "Id": 4, "BranchName": "Richmond Brighouse Library", "Location": 4 },
+  { "Id": 5, "BranchName": "Coquitlam City Centre Library", "Location": 5 },
+  { "Id": 6, "BranchName": "New Westminster Main Library", "Location": 6 },
+  { "Id": 7, "BranchName": "North Vancouver City Library", "Location": 7 },
+  { "Id": 8, "BranchName": "Langley Township Library", "Location": 8 },
+  { "Id": 9, "BranchName": "Delta George Mackie Library", "Location": 9 },
+  { "Id": 10, "BranchName": "Abbotsford Community Library", "Location": 10 },
+  { "Id": 11, "BranchName": "Vancouver West End Library", "Location": 1 },
+  { "Id": 12, "BranchName": "Surrey Newton Library", "Location": 2 },
+  { "Id": 13, "BranchName": "Burnaby Brentwood Library", "Location": 3 },
+  { "Id": 14, "BranchName": "Richmond Ironwood Library", "Location": 4 },
+  { "Id": 15, "BranchName": "Coquitlam Poirier Library", "Location": 5 },
+  { "Id": 16, "BranchName": "New Westminster Queensborough Library", "Location": 6 },
+  { "Id": 17, "BranchName": "North Vancouver Lynn Valley Library", "Location": 7 },
+  { "Id": 18, "BranchName": "Langley City Library", "Location": 8 },
+  { "Id": 19, "BranchName": "Delta Tsawwassen Library", "Location": 9 },
+  { "Id": 20, "BranchName": "Abbotsford Clearbrook Library", "Location": 10 }
+]

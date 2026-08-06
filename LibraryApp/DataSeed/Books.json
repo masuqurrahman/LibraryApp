@@ -1,0 +1,223 @@
+[
+  {
+    "Id": 2,
+    "Title": "The Hobbit",
+    "Price": 18.99,
+    "AuthorId": 3,
+    "Category": 1,
+    "LibraryBranchId": 8,
+    "PublishedDate": "1937-09-21"
+  },
+  {
+    "Id": 6,
+    "Title": "A Game of Thrones",
+    "Price": 22.50,
+    "AuthorId": 2,
+    "Category": 1,
+    "LibraryBranchId": 13,
+    "PublishedDate": "1996-08-06"
+  },
+  {
+    "Id": 13,
+    "Title": "Harry Potter and the Philosopher's Stone",
+    "Price": 19.99,
+    "AuthorId": 1,
+    "Category": 1,
+    "LibraryBranchId": 1,
+    "PublishedDate": "1997-06-26"
+  },
+  {
+    "Id": 19,
+    "Title": "The Shining",
+    "Price": 21.25,
+    "AuthorId": 5,
+    "Category": 1,
+    "LibraryBranchId": 16,
+    "PublishedDate": "1977-01-28"
+  },
+
+  {
+    "Id": 1,
+    "Title": "Sapiens: A Brief History of Humankind",
+    "Price": 24.99,
+    "AuthorId": 16,
+    "Category": 2,
+    "LibraryBranchId": 4,
+    "PublishedDate": "2011-01-01"
+  },
+  {
+    "Id": 10,
+    "Title": "The Art of War",
+    "Price": 12.00,
+    "AuthorId": 17,
+    "Category": 2,
+    "LibraryBranchId": 19,
+    "PublishedDate": "1910-01-01"
+  },
+  {
+    "Id": 11,
+    "Title": "The Diary of a Young Girl",
+    "Price": 14.99,
+    "AuthorId": 11,
+    "Category": 2,
+    "LibraryBranchId": 5,
+    "PublishedDate": "1947-06-25"
+  },
+  {
+    "Id": 22,
+    "Title": "Educated",
+    "Price": 16.95,
+    "AuthorId": 15,
+    "Category": 2,
+    "LibraryBranchId": 13,
+    "PublishedDate": "2018-02-18"
+  },
+
+  {
+    "Id": 7,
+    "Title": "The Selfish Gene",
+    "Price": 18.75,
+    "AuthorId": 16,
+    "Category": 3,
+    "LibraryBranchId": 9,
+    "PublishedDate": "1976-01-01"
+  },
+  {
+    "Id": 16,
+    "Title": "The Origin of Species",
+    "Price": 22.00,
+    "AuthorId": 8,
+    "Category": 3,
+    "LibraryBranchId": 3,
+    "PublishedDate": "1859-11-24"
+  },
+  {
+    "Id": 17,
+    "Title": "Silent Spring",
+    "Price": 19.99,
+    "AuthorId": 9,
+    "Category": 3,
+    "LibraryBranchId": 18,
+    "PublishedDate": "1962-09-27"
+  },
+  {
+    "Id": 20,
+    "Title": "A Brief History of Time",
+    "Price": 20.50,
+    "AuthorId": 6,
+    "Category": 3,
+    "LibraryBranchId": 15,
+    "PublishedDate": "1988-03-01"
+  },
+
+  {
+    "Id": 3,
+    "Title": "Clean Code",
+    "Price": 35.00,
+    "AuthorId": 12,
+    "Category": 4,
+    "LibraryBranchId": 10,
+    "PublishedDate": "2008-08-01"
+  },
+  {
+    "Id": 12,
+    "Title": "Introduction to Algorithms",
+    "Price": 45.00,
+    "AuthorId": 8,
+    "Category": 4,
+    "LibraryBranchId": 17,
+    "PublishedDate": "1990-09-15"
+  },
+  {
+    "Id": 21,
+    "Title": "Design Patterns",
+    "Price": 40.25,
+    "AuthorId": 13,
+    "Category": 4,
+    "LibraryBranchId": 4,
+    "PublishedDate": "1994-10-21"
+  },
+  {
+    "Id": 29,
+    "Title": "The Pragmatic Programmer",
+    "Price": 38.50,
+    "AuthorId": 13,
+    "Category": 4,
+    "LibraryBranchId": 6,
+    "PublishedDate": "1999-10-30"
+  },
+
+  {
+    "Id": 5,
+    "Title": "Team of Rivals",
+    "Price": 21.75,
+    "AuthorId": 9,
+    "Category": 5,
+    "LibraryBranchId": 2,
+    "PublishedDate": "2005-10-25"
+  },
+  {
+    "Id": 8,
+    "Title": "The Wright Brothers",
+    "Price": 20.00,
+    "AuthorId": 19,
+    "Category": 5,
+    "LibraryBranchId": 6,
+    "PublishedDate": "2015-05-05"
+  },
+  {
+    "Id": 14,
+    "Title": "The Second World War",
+    "Price": 28.99,
+    "AuthorId": 10,
+    "Category": 5,
+    "LibraryBranchId": 12,
+    "PublishedDate": "1948-03-01"
+  },
+  {
+    "Id": 28,
+    "Title": "Guns, Germs, and Steel",
+    "Price": 25.50,
+    "AuthorId": 10,
+    "Category": 5,
+    "LibraryBranchId": 15,
+    "PublishedDate": "1997-03-01"
+  },
+
+  {
+    "Id": 4,
+    "Title": "Long Walk to Freedom",
+    "Price": 18.50,
+    "AuthorId": 20,
+    "Category": 6,
+    "LibraryBranchId": 11,
+    "PublishedDate": "1994-11-01"
+  },
+  {
+    "Id": 9,
+    "Title": "Becoming",
+    "Price": 24.99,
+    "AuthorId": 15,
+    "Category": 6,
+    "LibraryBranchId": 7,
+    "PublishedDate": "2018-11-13"
+  },
+  {
+    "Id": 15,
+    "Title": "The Diary of Frida Kahlo",
+    "Price": 17.99,
+    "AuthorId": 19,
+    "Category": 6,
+    "LibraryBranchId": 14,
+    "PublishedDate": "1995-01-01"
+  },
+  {
+    "Id": 27,
+    "Title": "Einstein: His Life and Universe",
+    "Price": 23.50,
+    "AuthorId": 16,
+    "Category": 6,
+    "LibraryBranchId": 3,
+    "PublishedDate": "2007-04-10"
+  }
+]

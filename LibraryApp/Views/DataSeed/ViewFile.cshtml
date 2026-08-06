@@ -1,0 +1,10 @@
+@model string
+@{
+    var fileName = ViewBag.FileName as string;
+}
+<h2>JSON File: @fileName</h2>
+<hr />
+
+<textarea class="form-control" rows="20" readonly>@Model</textarea>
+
+<a class="btn btn-secondary mt-3" asp-action="Index">Back</a>

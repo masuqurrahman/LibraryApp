@@ -1,0 +1,25 @@
+﻿@inject Microsoft.AspNetCore.Routing.LinkGenerator LinkGenerator
+
+@{
+    Layout = ViewData["Layout"]?.ToString() ?? "_Layout";
+    ViewData["Title"] = "Error";
+    var path = ViewData["Path"] ?? Context.Request.Path;
+    var detail = ViewData["Detail"] ?? "An unexpected error occurred.";
+}
+
+<div class="container text-center mt-5">
+    <div class="card shadow-sm border-0 mx-auto" style="max-width: 600px;">
+        <div class="card-body">
+            <h1 class="text-danger mb-3">
+                <i class="bi bi-exclamation-triangle-fill"></i> Oops! Something went wrong.
+            </h1>
+            <p class="lead">Please try again later or contact support if the problem persists.</p>
+
+            <hr />
+            <p class="text-muted small"><strong>Path:</strong> @path</p>
+            <p class="text-muted small"><strong>Details:</strong> @detail</p>
+
+            <a class="btn btn-primary mt-3" href="@LinkGenerator.GetPathByAction("Index", "Home")">Return Home</a>
+        </div>
+    </div>
+</div>

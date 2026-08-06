@@ -1,0 +1,46 @@
+@model LibraryApp.Models.LibraryBranch
+
+@{
+    ViewData["Title"] = "Details";
+}
+
+<nav class="breadcrumb-lg" style="--bs-breadcrumb-divider: '>';" aria-label="breadcrumb">
+    <ol class="breadcrumb">
+        <li class="breadcrumb-item"><a asp-action="Index">Library Branch</a></li>
+        <li class="breadcrumb-item active" aria-current="page">Detail</li>
+    </ol>
+</nav>
+<hr />
+
+<div class="row">
+    <div class="col-md-6">
+        <div class="card">
+            <div class="card-body">
+                <div class="row border-bottom py-2">
+                    <div class="col-sm-3 fw-bold">
+                        @Html.DisplayNameFor(model => model.BranchName)
+                    </div>
+                    <div class="col">
+                        @Html.DisplayFor(model => model.BranchName)
+                    </div>
+                </div>
+
+                <div class="row border-bottom py-2">
+                    <div class="col-sm-3 fw-bold">
+                        @Html.DisplayNameFor(model => model.Location)
+                    </div>
+                    <div class="col">
+                        @Html.DisplayFor(model => model.Location)
+                    </div>
+                </div>
+
+                <div class="row py-2">
+                    <div class="col-sm-5">
+                        <a asp-action="Edit" asp-route-id="@Model?.Id" class="btn btn-primary">Edit</a>
+                        <a asp-action="Index" class="btn btn-secondary">Cancel</a>
+                   </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

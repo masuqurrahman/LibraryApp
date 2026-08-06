@@ -1,0 +1,67 @@
+@model LibraryApp.Models.Author
+
+@{
+    ViewData["Title"] = "Details";
+}
+
+
+<nav class="breadcrumb-lg" style="--bs-breadcrumb-divider: '>';" aria-label="breadcrumb">
+    <ol class="breadcrumb">
+        <li class="breadcrumb-item"><a asp-action="Index">Authors</a></li>
+        <li class="breadcrumb-item active" aria-current="page">Detail</li>
+    </ol>
+</nav>
+
+<hr />
+<div class="row">
+    <div class="col-md-6">
+        <div class="card">
+            <div class="card-body">
+
+                <!-- Option 1: Use plain divs (recommended for Bootstrap layout) -->
+                <div class="row border-bottom py-2">
+                    <div class="col-sm-3 fw-bold">@Html.DisplayNameFor(model => model.Name)</div>
+                    <div class="col">@Html.DisplayFor(model => model.Name)</div>
+                </div>
+
+                <div class="row border-bottom py-2">
+                    <div class="col-sm-3 fw-bold">@Html.DisplayNameFor(model => model.Nationality)</div>
+                    <div class="col">@Html.DisplayFor(model => model.Nationality)</div>
+                </div>
+
+                <div class="row border-bottom py-2">
+                    <div class="col-sm-3 fw-bold">@Html.DisplayNameFor(model => model.Biography)</div>
+                    <div class="col">@Html.DisplayFor(model => model.Biography)</div>
+                </div>
+
+                <div class="row border-bottom py-2">
+                    <div class="col-sm-3 fw-bold">@Html.DisplayNameFor(model => model.DateOfBirth)</div>
+                    <div class="col">@Html.DisplayFor(model => model.DateOfBirth)</div>
+                </div>
+
+                <div class="row border-bottom py-2">
+                    <div class="col-sm-3 fw-bold">@Html.DisplayNameFor(model => model.DateOfDeath)</div>
+                    <div class="col">@Html.DisplayFor(model => model.DateOfDeath)</div>
+                </div>
+
+                <div class="row border-bottom py-2">
+                    <div class="col-sm-3 fw-bold">@Html.DisplayNameFor(model => model.CreatedAt)</div>
+                    <div class="col">@Html.DisplayFor(model => model.CreatedAt)</div>
+                </div>
+
+                <div class="row border-bottom py-2">
+                    <div class="col-sm-3 fw-bold">@Html.DisplayNameFor(model => model.UpdatedAt)</div>
+                    <div class="col">@Html.DisplayFor(model => model.UpdatedAt)</div>
+                </div>
+
+                <div class="row pt-2">
+                    <div class="col-sm-5">
+                        <a asp-action="Edit" asp-route-id="@Model?.Id" class="btn btn-primary">Edit</a>
+                        <a asp-action="Index" class="btn btn-secondary">Cancel</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</div>

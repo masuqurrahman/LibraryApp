@@ -1,0 +1,39 @@
+﻿@model Dictionary<LibraryApp.Models.Book.BookCategory, List<LibraryApp.Models.Book>>
+@{
+    Layout = "_HomeLayout";
+    ViewData["Title"] = "Home Page";
+}
+
+</br></br>
+@foreach (var categoryGroup in Model)
+{
+    <section class="section-home-padding">
+        <div class="container">
+            <h2 class="mb-4 text-uppercase text-primary">@categoryGroup.Key.ToString().Replace("_", " ")</h2>
+            <div class="row">
+                @foreach (var book in categoryGroup.Value)
+                {
+                    <div class="col-lg-3 col-md-6">
+                        <article class="post-grid mb-5 shadow-sm border rounded p-2">
+                            <a class="post-thumb mb-3 d-block" href="#">
+                                <img src="~/images/bookcat/@((int)book.Category).png"
+                                     alt="@book.Title"
+                                     class="img-fluid w-100" />
+                            </a>
+                            <span class="cat-name text-color font-extra text-sm text-uppercase letter-spacing-1">
+                                @book.Category
+                            </span>
+                            <h5 class="post-title mt-1">
+                                <a href="#">@(book.Title.Length > 30 ? book.Title.Substring(0, 30) + "..." : book.Title)</a>
+                            </h5>
+                            <p class="mb-1 text-muted small">By <strong>@book.Author?.Name</strong></p>
+                            <span class="text-muted letter-spacing text-uppercase font-sm">
+                                @book.PublishedDate.ToString("MMM dd, yyyy")
+                            </span>
+                        </article>
+                    </div>
+                }
+            </div>
+        </div>
+    </section>
+}

@@ -1,0 +1,114 @@
+@model LibraryApp.Models.Customer
+
+@{
+    ViewData["Title"] = "Edit";
+}
+
+<nav class="breadcrumb-lg" style="--bs-breadcrumb-divider: '>';" aria-label="breadcrumb">
+    <ol class="breadcrumb">
+        <li class="breadcrumb-item"><a asp-action="Index">Members</a></li>
+        <li class="breadcrumb-item active" aria-current="page">Edit</li>
+    </ol>
+</nav>
+<hr />
+
+<div class="row">
+    <div class="col-md-6">
+        <div class="card">
+            <div class="card-body">
+                <form asp-action="Edit" class="row g-3 needs-validation" novalidate>
+                    <div asp-validation-summary="All" class="text-danger mb-2"></div>
+                    <input type="hidden" asp-for="Id" />
+
+                    @* --- NAME FIELD --- *@
+                    <div class="mb-0">
+                        <label asp-for="Name" class="form-label"></label>
+                        @if (ViewBag.NameLocked == true)
+                        {
+                            <input asp-for="Name" class="form-control" readonly />
+                            <small class="text-muted">Name cannot be changed because it’s linked to a login account.</small>
+                        }
+                        else
+                        {
+                            <input asp-for="Name" class="form-control" required />
+                            <div class="invalid-feedback">
+                                Please enter a name.
+                            </div>
+                        }
+                    </div>
+
+                    @* --- EMAIL FIELD --- *@
+                    <div class="mb-0">
+                        <label asp-for="Email" class="form-label"></label>
+                        @if (ViewBag.EmailLocked == true)
+                        {
+                            <input asp-for="Email" class="form-control" readonly />
+                            <small class="text-muted">Email cannot be changed because it’s linked to a login account.</small>
+                        }
+                        else
+                        {
+                            <input asp-for="Email" class="form-control" required />
+                            <div class="invalid-feedback">
+                                Please enter a valid email.
+                            </div>
+                        }
+                    </div>
+
+                    @* --- PHONE FIELD --- *@
+                    <div class="mb-0">
+                        <label asp-for="Phone" class="form-label"></label>
+                        <input asp-for="Phone" class="form-control" required />
+                        <div class="invalid-feedback">
+                            Please enter a valid phone number.
+                        </div>
+                    </div>
+
+                    @* --- PASSWORD RESET SECTION (Fixed for CS8602) --- *@
+                    @if (ViewBag.EmailLocked == true)
+                    {
+                        <div class="mb-0 mt-3 p-3 bg-light border rounded">
+                            <label class="form-label fw-bold">Change Password</label>
+                            <input type="password" name="newPassword" class="form-control" placeholder="Leave blank to keep current password" autocomplete="new-password" />
+                            <small class="text-muted">Only enter a value here if you want to reset the user's password.</small>
+
+                            @{
+                                // Fix CS8602: Capture the state in a variable first to avoid multiple null checks
+                                var passwordState = ViewData.ModelState["newPassword"];
+                            }
+
+                            @if (passwordState != null && passwordState.Errors.Count > 0)
+                            {
+                                <div class="text-danger mt-1">
+                                    @foreach (var error in passwordState.Errors)
+                                    {
+                                        <span>@error.ErrorMessage</span>
+                            
+                                        <br />
+                                    }
+                                </div>
+                            }
+                        </div>
+                    }
+                    else
+                    {
+                        <div class="alert alert-warning mt-3 mb-0">
+                            <small>This customer does not have a login account yet, so a password cannot be set.</small>
+                        </div>
+                    }
+
+                    @* --- BUTTONS --- *@
+                    <div class="mb-0 mt-3">
+                        <input type="submit" value="Save" class="btn btn-primary me-2" />
+                        <a asp-action="Index" class="btn btn-secondary">Cancel</a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}
